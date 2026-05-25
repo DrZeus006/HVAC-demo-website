@@ -1,0 +1,291 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>MAX-VOLT HVAC | Professional Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#31334b",
+                        "surface-tint": "#ffb596",
+                        "error-container": "#93000a",
+                        "secondary-fixed": "#e2e0fc",
+                        "outline-variant": "#594137",
+                        "on-secondary-fixed-variant": "#45455b",
+                        "on-error": "#690005",
+                        "on-primary-container": "#4d1900",
+                        "primary": "#ffb596",
+                        "on-surface-variant": "#e1bfb2",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-container": "#1c1e34",
+                        "on-tertiary": "#2f3131",
+                        "error": "#ffb4ab",
+                        "inverse-primary": "#a33e00",
+                        "tertiary": "#c6c6c7",
+                        "surface": "#0f1128",
+                        "on-primary": "#581e00",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface-container-low": "#181a30",
+                        "on-tertiary-container": "#282a2a",
+                        "primary-container": "#f26411",
+                        "surface-container-lowest": "#0a0c22",
+                        "primary-fixed": "#ffdbcd",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-highest": "#31334b",
+                        "on-primary-fixed": "#360f00",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "secondary": "#c6c4df",
+                        "tertiary-container": "#909191",
+                        "secondary-container": "#47475d",
+                        "surface-bright": "#35374f",
+                        "primary-fixed-dim": "#ffb596",
+                        "on-secondary": "#2f2e43",
+                        "on-background": "#e0e0ff",
+                        "surface-container-high": "#26283f",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-secondary-fixed": "#1a1a2e",
+                        "outline": "#a98a7e",
+                        "surface-dim": "#0f1128",
+                        "secondary-fixed-dim": "#c6c4df",
+                        "on-surface": "#e0e0ff",
+                        "inverse-surface": "#e0e0ff",
+                        "inverse-on-surface": "#2d2f46",
+                        "background": "#0f1128",
+                        "on-secondary-container": "#b8b6d0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "container-max": "1280px",
+                        "section-padding-mobile": "64px",
+                        "gutter": "24px",
+                        "stack-gap": "32px",
+                        "section-padding-desktop": "120px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Oswald"],
+                        "body-lg": ["Inter"],
+                        "label-bold": ["Inter"],
+                        "body-md": ["Inter"],
+                        "button": ["Oswald"],
+                        "headline-lg-mobile": ["Oswald"],
+                        "display": ["Oswald"],
+                        "headline-md": ["Oswald"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "button": ["18px", { "lineHeight": "24px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display": ["72px", { "lineHeight": "80px", "letterSpacing": "0.02em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .icon-fill { font-variation-settings: 'FILL' 1; }
+    </style>
+</head>
+<body class="antialiased font-body-md text-body-md">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface border-b border-outline-variant dark:border-outline-variant sticky top-0 z-50 w-full transition-all duration-300">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<!-- Brand -->
+<a class="text-headline-md font-headline-md font-bold text-on-surface uppercase tracking-tighter flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-primary-container text-4xl" data-icon="ac_unit" data-weight="fill">ac_unit</span>
+                MAX-VOLT HVAC
+            </a>
+<!-- Desktop Nav -->
+<ul class="hidden md:flex gap-8 items-center">
+<li class=""><a class="font-button text-button text-on-surface dark:text-on-surface hover:text-primary transition-colors duration-200 uppercase tracking-widest" href="#">Services</a></li>
+<li class=""><a class="font-button text-button text-on-surface dark:text-on-surface hover:text-primary transition-colors duration-200 uppercase tracking-widest" href="#">About</a></li>
+<li class=""><a class="font-button text-button text-on-surface dark:text-on-surface hover:text-primary transition-colors duration-200 uppercase tracking-widest" href="#">Reviews</a></li>
+<li class=""><a class="font-button text-button text-on-surface dark:text-on-surface hover:text-primary transition-colors duration-200 uppercase tracking-widest" href="#">Areas</a></li>
+<li class=""><a class="font-button text-button text-on-surface dark:text-on-surface hover:text-primary transition-colors duration-200 uppercase tracking-widest" href="#">Contact</a></li>
+</ul>
+<!-- Actions -->
+<div class="hidden lg:flex items-center gap-6">
+<a class="font-button text-button text-on-surface flex items-center gap-2 hover:text-primary transition-colors" href="tel:8005550199">
+<span class="material-symbols-outlined text-primary-container">phone_in_talk</span>
+                    (800) 555-0199
+                </a>
+<a class="bg-primary-container text-on-primary-container font-button text-button px-6 py-3 uppercase tracking-wider hover:bg-opacity-90 transition-all border border-transparent hover:border-primary-container shadow-[2px_2px_0px_0px_rgba(255,181,150,1)] hover:shadow-none hover:translate-y-[2px] hover:translate-x-[2px]" href="#">
+                    Free Estimate
+                </a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface p-2">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative bg-surface pt-section-padding-mobile pb-section-padding-desktop lg:pt-section-padding-desktop border-b border-outline-variant overflow-hidden" style="background-image: linear-gradient(to right, rgba(15, 17, 40, 0.8) 0%, rgba(15, 17, 40, 0.4) 60%, rgba(15, 17, 40, 0.3) 100%), url(&quot;{{DATA:IMAGE:IMAGE_10}}&quot;); background-size: cover; background-position: center center;">
+<div class="max-w-container-max mx-auto px-gutter gap-8 items-center relative z-10">
+<div class="max-w-xl flex flex-col gap-8 relative z-10">
+    <div class="inline-flex items-center gap-2 bg-surface-container px-4 py-2 border border-outline-variant self-start">
+        <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+        <span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-wider">24/7 Emergency Service Available</span>
+    </div>
+    <h1 class="font-display text-display text-on-surface uppercase leading-none tracking-tighter">
+        Fast HVAC Repair &amp; Installation<br>
+        <span class="text-primary-container">— Done Right</span><br>
+        The First Time
+    </h1>
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+        Expert cooling and heating solutions for your home and business. Professional service you can trust, backed by a 100% satisfaction guarantee.
+    </p>
+    <div class="flex flex-wrap gap-4 pt-4">
+        <a class="bg-primary-container text-on-primary-container font-button text-button px-8 py-4 flex items-center gap-3 uppercase tracking-wider hover:bg-opacity-90 transition-all border border-transparent shadow-[4px_4px_0px_0px_rgba(255,181,150,1)] hover:shadow-none hover:translate-y-[4px] hover:translate-x-[4px]" href="tel:8005550199">
+            <span class="material-symbols-outlined">phone</span> Call Now
+        </a>
+        <a class="bg-surface-container-high text-on-surface font-button text-button px-8 py-4 flex items-center gap-3 uppercase tracking-wider border border-outline-variant hover:bg-surface-bright transition-all" href="#booking">
+            <span class="material-symbols-outlined">calendar_month</span> Book Online
+        </a>
+    </div>
+    <div class="flex flex-wrap gap-6 mt-8 pt-8 border-t border-outline-variant opacity-80">
+        <div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary-container">verified</span><span class="font-label-bold text-label-bold text-on-surface uppercase">Licensed</span></div>
+        <div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary-container">shield</span><span class="font-label-bold text-label-bold text-on-surface uppercase">Insured</span></div>
+        <div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary-container">star</span><span class="font-label-bold text-label-bold text-on-surface uppercase">5-Star Rated</span></div>
+    </div>
+</div>
+</div>
+</section>
+<!-- Services Bento -->
+<section class="bg-surface-container-lowest py-section-padding-desktop border-b border-outline-variant">
+<div class="max-w-container-max mx-auto px-gutter flex flex-col gap-stack-gap">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase tracking-tighter">Our Services</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-4 max-w-2xl">Comprehensive heating, cooling, and air quality solutions engineered for maximum efficiency and reliability.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Large Card 1 -->
+<div class="lg:col-span-2 lg:row-span-2 group relative overflow-hidden bg-surface-container border border-outline-variant p-8 flex flex-col justify-end min-h-[400px]">
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent z-10"></div>
+<img alt="" class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-60 transition-opacity duration-500 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAAC9RmtMf3ryPE-yB-0aTI_zsMlrRuRHjdzln65RcOcE4imSNM_-8DY_zApm5YB3fj-MrMN6oJ4PELVL25CjYVC3dEeV1zvIZL-7c_64WMVZUSbEMn4TncKtM1unuo7Vg3JotDfn_6sT-OaSP5_ck19x_ZaTuTQAXFFfSApPgTAHI-XdvWZeydH4N8QRu1oZ3bd_9iXJWfsKMQmldryvns2WiWaQjWT2-I5bDBCvQvVdZjM3xHQg8lppBuSah0igm8nupO-XlzwE">
+<div class="relative z-20 mt-auto">
+<span class="material-symbols-outlined text-primary-container text-5xl mb-4 icon-fill">hvac</span>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase mb-2">AC Repair &amp; Service</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 max-w-md">Rapid diagnostics and permanent fixes for all major air conditioning brands. We restore your comfort quickly.</p>
+<a class="inline-flex items-center gap-2 font-button text-button text-primary-container uppercase hover:text-primary transition-colors" href="#">Learn More <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+<!-- Large Card 2 -->
+<div class="lg:col-span-2 bg-surface-container border border-outline-variant p-8 hover:bg-surface-container-high transition-colors group">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-primary-container text-4xl">ac_unit</span>
+<span class="material-symbols-outlined text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity">arrow_outward</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase mb-2">New AC Installation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Energy-efficient system design and precision installation tailored to your specific square footage and load requirements.</p>
+<a class="inline-flex items-center gap-2 font-button text-button text-primary-container uppercase hover:text-primary transition-colors mt-auto" href="#">Learn More <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+<!-- Small Card 1 -->
+<div class="bg-surface-container border border-outline-variant p-6 hover:bg-surface-container-high transition-colors group flex flex-col">
+<span class="material-symbols-outlined text-primary-container text-3xl mb-4">local_fire_department</span>
+<h3 class="font-label-bold text-label-bold text-on-surface uppercase mb-2 text-lg">Heating Repair</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mb-4 flex-grow">Fast response furnace and heat pump repairs.</p>
+<a class="inline-flex items-center gap-1 font-label-bold text-label-bold text-primary-container uppercase hover:text-primary transition-colors" href="#">Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Small Card 2 -->
+<div class="bg-surface-container border border-outline-variant p-6 hover:bg-surface-container-high transition-colors group flex flex-col">
+<span class="material-symbols-outlined text-primary-container text-3xl mb-4">home_repair_service</span>
+<h3 class="font-label-bold text-label-bold text-on-surface uppercase mb-2 text-lg">Furnace Install</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mb-4 flex-grow">High-efficiency heating system upgrades.</p>
+<a class="inline-flex items-center gap-1 font-label-bold text-label-bold text-primary-container uppercase hover:text-primary transition-colors" href="#">Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Small Card 3 -->
+<div class="bg-surface-container border border-outline-variant p-6 hover:bg-surface-container-high transition-colors group flex flex-col">
+<span class="material-symbols-outlined text-primary-container text-3xl mb-4">air</span>
+<h3 class="font-label-bold text-label-bold text-on-surface uppercase mb-2 text-lg">IAQ Solutions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mb-4 flex-grow">Purification and ventilation systems.</p>
+<a class="inline-flex items-center gap-1 font-label-bold text-label-bold text-primary-container uppercase hover:text-primary transition-colors" href="#">Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Small Card 4 -->
+<div class="bg-surface-container border border-outline-variant p-6 hover:bg-surface-container-high transition-colors group flex flex-col">
+<span class="material-symbols-outlined text-primary-container text-3xl mb-4">engineering</span>
+<h3 class="font-label-bold text-label-bold text-on-surface uppercase mb-2 text-lg">Maintenance</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mb-4 flex-grow">Preventative tune-ups and service plans.</p>
+<a class="inline-flex items-center gap-1 font-label-bold text-label-bold text-primary-container uppercase hover:text-primary transition-colors" href="#">Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Emergency CTA -->
+<section class="bg-primary-container py-12 relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiMwMDAiLz48L3N2Zz4=')]"></div>
+<div class="max-w-container-max mx-auto px-gutter relative z-10 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-primary-container uppercase font-bold tracking-tighter mb-2 flex items-center gap-3 justify-center md:justify-start">
+<span class="material-symbols-outlined text-4xl animate-pulse">warning</span>
+                        AC Emergency?
+                    </h2>
+<p class="font-body-lg text-body-lg text-on-primary-container font-semibold">We Respond in 60 Minutes or Less. (800) 555-0199</p>
+</div>
+<a class="bg-background text-on-surface font-button text-button px-10 py-4 uppercase tracking-wider hover:bg-surface-container-highest transition-colors whitespace-nowrap border-2 border-background" href="tel:8005550199">
+                    Call Now
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t-4 border-primary dark:border-primary">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-stack-gap px-gutter py-section-padding-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-2">
+<a class="text-headline-md font-headline-md font-bold text-on-surface uppercase tracking-tighter flex items-center gap-2 mb-6" href="#">
+<span class="material-symbols-outlined text-primary-container text-4xl" data-icon="ac_unit" data-weight="fill">ac_unit</span>
+                    MAX-VOLT HVAC
+                </a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mb-8">
+                    Precision heating and cooling engineering for residential and commercial applications. Setting the standard for reliability.
+                </p>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface uppercase tracking-widest mb-6">Services</h4>
+<ul class="flex flex-col gap-4">
+<li class=""><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Residential AC</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Furnace Repair</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">IAQ Solutions</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Commercial HVAC</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors text-primary-container font-semibold flex items-center gap-2" href="#">Emergency Service <span class="material-symbols-outlined text-sm">flash_on</span></a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface uppercase tracking-widest mb-6">Legal</h4>
+<ul class="flex flex-col gap-4">
+<li class=""><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Privacy Policy</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-outline-variant px-gutter py-8 text-center">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 MAX-VOLT HVAC Services. Licensed &amp; Insured.</p>
+</div>
+</footer>
+
+
+</body></html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Apex Precision HVAC - Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#e0e0ff",
+                        "surface-variant": "#31334b",
+                        "outline": "#a98a7e",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "error": "#ffb4ab",
+                        "surface": "#0f1128",
+                        "surface-container-high": "#26283f",
+                        "primary": "#ffb596",
+                        "on-tertiary": "#2f3131",
+                        "background": "#0f1128",
+                        "primary-container": "#f26411",
+                        "primary-fixed-dim": "#ffb596",
+                        "on-secondary-fixed": "#1a1a2e",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#0a0c22",
+                        "on-primary-fixed": "#360f00",
+                        "on-tertiary-container": "#282a2a",
+                        "surface-dim": "#0f1128",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "outline-variant": "#594137",
+                        "inverse-primary": "#a33e00",
+                        "surface-tint": "#ffb596",
+                        "surface-container-highest": "#31334b",
+                        "secondary-container": "#47475d",
+                        "on-surface-variant": "#e1bfb2",
+                        "tertiary": "#c6c6c7",
+                        "on-primary-container": "#4d1900",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-secondary-container": "#b8b6d0",
+                        "primary-fixed": "#ffdbcd",
+                        "on-primary": "#581e00",
+                        "surface-bright": "#35374f",
+                        "on-error": "#690005",
+                        "surface-container-low": "#181a30",
+                        "secondary": "#c6c4df",
+                        "inverse-on-surface": "#2d2f46",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "secondary-fixed-dim": "#c6c4df",
+                        "on-surface": "#e0e0ff",
+                        "inverse-surface": "#e0e0ff",
+                        "on-secondary": "#2f2e43",
+                        "on-secondary-fixed-variant": "#45455b",
+                        "tertiary-container": "#909191",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#e2e0fc",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "surface-container": "#1c1e34"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-gap": "32px",
+                        "section-padding-mobile": "64px",
+                        "section-padding-desktop": "120px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Oswald"],
+                        "body-md": ["Inter"],
+                        "button": ["Oswald"],
+                        "body-lg": ["Inter"],
+                        "label-bold": ["Inter"],
+                        "headline-md": ["Oswald"],
+                        "headline-lg-mobile": ["Oswald"],
+                        "display": ["Oswald"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "button": ["18px", { "lineHeight": "24px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display": ["72px", { "lineHeight": "80px", "letterSpacing": "0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #0f1128;
+            color: #e0e0ff;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased pt-20">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface fixed top-0 w-full z-50 border-b border-surface-variant dark:border-surface-variant">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-on-surface dark:text-on-surface font-bold tracking-tighter">
+                Apex Precision HVAC
+            </div>
+<div class="hidden md:flex gap-8 items-center font-button text-button uppercase tracking-wider">
+<a class="text-primary dark:text-primary border-b-2 border-primary pb-1 Active: scale-95 transition-transform duration-150" href="#">Services</a>
+<a class="text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200" href="#">About</a>
+<a class="text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200" href="#">Reviews</a>
+<a class="text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200" href="#">Areas</a>
+<a class="text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200" href="#">Contact</a>
+</div>
+<div class="hidden md:flex gap-4 items-center">
+<a class="font-button text-button uppercase tracking-wider text-on-surface dark:text-on-surface hover:text-primary-container transition-colors duration-200" href="tel:5550123456">
+                    (555) 012-3456
+                </a>
+<button class="bg-[#e85d04] hover:bg-[#cc5203] text-white font-button text-button uppercase tracking-wider py-3 px-6 rounded-none transition-colors duration-200 border-none">
+                    Free Estimate
+                </button>
+</div>
+<!-- Mobile Menu Button -->
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined" style="font-size: 32px;">menu</span>
+</button>
+</div>
+</nav>
+<!-- Page Header -->
+<header class="py-section-padding-mobile md:py-section-padding-desktop px-margin-mobile md:px-gutter max-w-container-max mx-auto border-b border-surface-variant">
+<h1 class="font-display text-display uppercase text-on-background mb-4">Our Services</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Precision-engineered HVAC solutions for residential and commercial environments. We deliver technical mastery, rapid response, and unwavering reliability.
+        </p>
+</header>
+<!-- Main Content Area -->
+<main class="py-section-padding-mobile md:py-section-padding-desktop">
+<!-- Service Blocks Container -->
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter space-y-[120px]">
+<!-- Service Block 1: AC Repair -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-6 order-2 md:order-1">
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" style="font-size: 40px; font-variation-settings: 'FILL' 1;">ac_unit</span>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-background">AC Repair</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Rapid diagnostics and expert repair for all major air conditioning brands. Our technicians utilize advanced diagnostic tools to pinpoint issues swiftly, minimizing downtime and restoring comfort to your environment.
+                        </p>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                                24/7 Emergency Response Available
+                            </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                                Refrigerant Leak Detection &amp; Repair
+                            </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                                Compressor &amp; Coil Replacements
+                            </li>
+</ul>
+<button class="bg-[#e85d04] hover:bg-[#cc5203] text-white font-button text-button uppercase tracking-wider py-4 px-8 rounded-none transition-colors duration-200 mt-4 inline-flex items-center gap-2">
+                            Request Repair <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="md:col-span-6 order-1 md:order-2 h-[400px] border border-surface-variant relative overflow-hidden">
+<img alt="A professional HVAC technician in a dark blue uniform carefully inspecting the external condenser unit of a residential air conditioning system. The technician is using a digital multimeter to check electrical connections. The scene is outdoors on a sunny day, with a focus on technical precision and safety. The color palette emphasizes the dark blue of the uniform against the metallic gray of the AC unit." class="absolute inset-0 w-full h-full object-cover filter brightness-75 hover:brightness-100 transition-all duration-500" data-alt="A professional HVAC technician in a dark blue uniform carefully inspecting the external condenser unit of a residential air conditioning system. The technician is using a digital multimeter to check electrical connections. The scene is outdoors on a sunny day, with a focus on technical precision and safety. The color palette emphasizes the dark blue of the uniform against the metallic gray of the AC unit." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLKjK6a2y5DWFAViMFvxi3gP9IuZD9Ery59XA2wm8FQTgMvBeiFhs3QlJN1mfNlfmkqrcJWZL2OnBWHCku1Uwjc2bQBqHUiybzOfwejD4t_QlxnhuKLwoIcG6CHeXr6lVE13RlkypwfCBRfkJ_armMYjcXjWgl1QaD-mW5l1uyJiiEmibSzHF1xbGnOJ3ANmtOKHNnDYc-z_6f_Ejr9prrvRiTMV2GTiUG4W6PI_QZi_XJJmIwqGtX6zi_jeHbknJhbGFgQdFf1yc"/>
+</div>
+</section>
+<!-- Service Block 2: AC Installation -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-6 h-[400px] border border-surface-variant relative overflow-hidden">
+<img alt="A close-up view of a brand new, highly efficient central air conditioning compressor unit being installed on a concrete pad. The metallic fins are pristine, and the copper refrigerant lines are freshly connected and insulated. The lighting highlights the sleek, modern design of the machinery against a slightly blurred background of a modern home exterior. The image conveys high-end technology and precise installation standards." class="absolute inset-0 w-full h-full object-cover filter brightness-75 hover:brightness-100 transition-all duration-500" data-alt="A close-up view of a brand new, highly efficient central air conditioning compressor unit being installed on a concrete pad. The metallic fins are pristine, and the copper refrigerant lines are freshly connected and insulated. The lighting highlights the sleek, modern design of the machinery against a slightly blurred background of a modern home exterior. The image conveys high-end technology and precise installation standards." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGmJVFM-rsiu1sIXrAVDdM1ifnF5C1xKVKgWsCMm5UxEPCE7GlmL-MPRh5--d1TwMjFjvKP4giOVO93r11q9da7yfFbR2jo0SmrfGYgmpMjFOSZ8vI6MEOFXeEpp8308rfbu2EwnRxcZJ1fFK7Dry78Bb3wlysYkXERwlv7ex8UVqkg7pi4xifYnx3ftwBgEjFVF8xR-yRKjsaxMZRv9DHIeFswZQ5EIekGKyFJ2a1tZizwFEKINDh9_stby9BBiUlfrECAXQqNDo"/>
+</div>
+<div class="md:col-span-6">
+<div class="space-y-6 md:pl-12">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" style="font-size: 40px; font-variation-settings: 'FILL' 1;">mode_fan</span>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-background">AC Installation</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Premium system design and installation tailored to your specific architectural requirements. We calculate exact load requirements to ensure optimal efficiency and longevity of your new cooling system.
+                        </p>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                                Precise Manual J Load Calculations
+                            </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                                High-SEER Efficiency System Options
+                            </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                                Custom Ductwork Design &amp; Fabrication
+                            </li>
+</ul>
+<button class="bg-[#e85d04] hover:bg-[#cc5203] text-white font-button text-button uppercase tracking-wider py-4 px-8 rounded-none transition-colors duration-200 mt-4 inline-flex items-center gap-2">
+                            Get a Quote <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Service Block 3: Heating Repair -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-6 order-2 md:order-1">
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" style="font-size: 40px; font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-background">Heating Repair</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Comprehensive repair services for furnaces, heat pumps, and boilers. Our technicians are trained to handle complex combustion and electrical issues safely, ensuring your heating system operates at peak performance when you need it most.
+                        </p>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                                Heat Exchanger Inspections
+                            </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                                Ignition System Diagnostics
+                            </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                                Thermostat Calibration &amp; Repair
+                            </li>
+</ul>
+<button class="bg-[#e85d04] hover:bg-[#cc5203] text-white font-button text-button uppercase tracking-wider py-4 px-8 rounded-none transition-colors duration-200 mt-4 inline-flex items-center gap-2">
+                            Schedule Service <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="md:col-span-6 order-1 md:order-2 h-[400px] border border-surface-variant relative overflow-hidden">
+<img alt="Inside a dimly lit utility room, a high-efficiency natural gas furnace stands prominently. The metal casing is a stark gray against the shadows. The glowing blue flame of the burner assembly is visible through an inspection port, providing a stark contrast to the dark environment. The scene emphasizes industrial reliability and controlled power." class="absolute inset-0 w-full h-full object-cover filter brightness-75 hover:brightness-100 transition-all duration-500" data-alt="Inside a dimly lit utility room, a high-efficiency natural gas furnace stands prominently. The metal casing is a stark gray against the shadows. The glowing blue flame of the burner assembly is visible through an inspection port, providing a stark contrast to the dark environment. The scene emphasizes industrial reliability and controlled power." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9C8V4AeiUtpnkyXfwEvniAF0fAYFrDUkxZe0MP0p0-Nk8NdJzGIbcgOqjuErMqgKem62B4U1Kht0Cbw1amneaep24Y2n5cwUZNlqPotYQHejQ1JlzOW07TmOjx5I6tTXhCMQRT3DlGeLdSmpogR6K240YAd6KOMMeBOUaokNASHPf6tOtYjCokZNDy_OiB1HXHrAnyAQun12KDL0C9Bh_tChkL1A1r3vg9U5QwLoN_s1FCDNc94PRUd_csrT8yYFC17M-WTzU-hs"/>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-surface-variant dark:border-surface-variant w-full">
+<div class="flex flex-col md:flex-row justify-between items-center py-section-padding-mobile md:py-12 px-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-on-surface dark:text-on-surface mb-6 md:mb-0">
+                Apex Precision HVAC
+            </div>
+<div class="flex flex-wrap justify-center gap-6 font-body-md text-body-md">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Residential Services</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Commercial HVAC</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Emergency Repair</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Terms of Service</a>
+</div>
+<div class="text-on-surface-variant font-body-md mt-6 md:mt-0">
+                © 2024 Apex Precision HVAC. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

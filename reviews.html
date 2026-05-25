@@ -1,0 +1,936 @@
+<!DOCTYPE html><html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Reviews | Apex Precision HVAC</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#e0e0ff",
+                        "surface-variant": "#31334b",
+                        "outline": "#a98a7e",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "error": "#ffb4ab",
+                        "surface": "#0f1128",
+                        "surface-container-high": "#26283f",
+                        "primary": "#ffb596",
+                        "on-tertiary": "#2f3131",
+                        "background": "#0f1128",
+                        "primary-container": "#f26411",
+                        "primary-fixed-dim": "#ffb596",
+                        "on-secondary-fixed": "#1a1a2e",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#0a0c22",
+                        "on-primary-fixed": "#360f00",
+                        "on-tertiary-container": "#282a2a",
+                        "surface-dim": "#0f1128",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "outline-variant": "#594137",
+                        "inverse-primary": "#a33e00",
+                        "surface-tint": "#ffb596",
+                        "surface-container-highest": "#31334b",
+                        "secondary-container": "#47475d",
+                        "on-surface-variant": "#e1bfb2",
+                        "tertiary": "#c6c6c7",
+                        "on-primary-container": "#4d1900",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-secondary-container": "#b8b6d0",
+                        "primary-fixed": "#ffdbcd",
+                        "on-primary": "#581e00",
+                        "surface-bright": "#35374f",
+                        "on-error": "#690005",
+                        "surface-container-low": "#181a30",
+                        "secondary": "#c6c4df",
+                        "inverse-on-surface": "#2d2f46",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "secondary-fixed-dim": "#c6c4df",
+                        "on-surface": "#e0e0ff",
+                        "inverse-surface": "#e0e0ff",
+                        "on-secondary": "#2f2e43",
+                        "on-secondary-fixed-variant": "#45455b",
+                        "tertiary-container": "#909191",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#e2e0fc",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "surface-container": "#1c1e34"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-gap": "32px",
+                        "section-padding-mobile": "64px",
+                        "section-padding-desktop": "120px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Oswald"],
+                        "body-md": ["Inter"],
+                        "button": ["Oswald"],
+                        "body-lg": ["Inter"],
+                        "label-bold": ["Inter"],
+                        "headline-md": ["Oswald"],
+                        "headline-lg-mobile": ["Oswald"],
+                        "display": ["Oswald"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "button": ["18px", { "lineHeight": "24px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display": ["72px", { "lineHeight": "80px", "letterSpacing": "0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f1128; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #31334b; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f26411; 
+        }
+    
+      .reviewsSwiper .swiper-slide {
+        width: 380px !important;
+        height: auto;
+      }
+    </style>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>.swiper-pagination-bullet-active { background: #f26411 !important; }
+      .reviewsSwiper .swiper-slide {
+        width: 380px !important;
+        height: auto;
+      }
+    </style>
+
+    
+
+    <style>
+      .marquee-container {
+        display: flex;
+        overflow: hidden;
+        width: 100%;
+        padding-bottom: 4rem;
+        padding-top: 1rem;
+      }
+      .marquee-track {
+        display: flex;
+        gap: 30px;
+        width: max-content;
+        /* Start from -50% (left) and translate to 0 (right) for left-to-right animation */
+        animation: marquee-left-to-right var(--track-speed) linear infinite;
+        padding-left: 30px;
+      }
+      .marquee-container:hover .marquee-track {
+        animation-play-state: paused !important;
+      }
+      .marquee-card {
+        width: 380px !important;
+        flex-shrink: 0;
+      }
+      @keyframes marquee-left-to-right {
+        0% { transform: translateX(calc(-50% - 15px)); }
+        100% { transform: translateX(0); }
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface border-b border-outline-variant dark:border-outline-variant sticky top-0 z-50 w-full transition-all duration-300">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<!-- Brand -->
+<a class="text-headline-md font-headline-md font-bold text-on-surface uppercase tracking-tighter flex items-center gap-2 group" href="index.html">
+<span class="material-symbols-outlined text-primary-container text-4xl group-hover:scale-110 transition-transform duration-300" data-icon="ac_unit" data-weight="fill">ac_unit</span>
+                <span class="group-hover:text-primary transition-colors duration-300">MAX-VOLT HVAC</span>
+            </a>
+<!-- Desktop Nav -->
+<ul class="hidden md:flex gap-8 items-center">
+<li class="relative group"><a class="font-button text-button text-on-surface dark:text-on-surface group-hover:text-primary transition-colors duration-300 uppercase tracking-widest inline-block" href="index.html">Home</a><span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></li>
+<li class="relative group"><a class="font-button text-button text-on-surface dark:text-on-surface group-hover:text-primary transition-colors duration-300 uppercase tracking-widest inline-block" href="services.html">Services</a><span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></li>
+<li class="relative group"><a class="font-button text-button text-on-surface dark:text-on-surface group-hover:text-primary transition-colors duration-300 uppercase tracking-widest inline-block" href="about.html">About</a><span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></li>
+<li class="relative group"><a class="font-button text-button text-on-surface dark:text-on-surface group-hover:text-primary transition-colors duration-300 uppercase tracking-widest inline-block" href="reviews.html">Reviews</a><span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></li>
+<li class="relative group"><a class="font-button text-button text-on-surface dark:text-on-surface group-hover:text-primary transition-colors duration-300 uppercase tracking-widest inline-block" href="areas.html">Areas</a><span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></li>
+<li class="relative group"><a class="font-button text-button text-on-surface dark:text-on-surface group-hover:text-primary transition-colors duration-300 uppercase tracking-widest inline-block" href="contact.html">Contact</a><span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></li>
+</ul>
+<!-- Actions -->
+<div class="hidden lg:flex items-center gap-6">
+<a class="font-button text-button text-on-surface flex items-center gap-2 hover:text-primary transition-colors duration-300 group" href="tel:8005550199">
+<span class="material-symbols-outlined text-primary-container group-hover:scale-110 transition-transform duration-300">phone_in_talk</span>
+                    (800) 555-0199
+                </a>
+<a class="bg-primary-container text-on-primary-container font-button text-button px-6 py-3 uppercase tracking-wider hover:bg-inverse-primary transition-all duration-300 border border-transparent hover:border-primary-container shadow-[2px_2px_0px_0px_rgba(255,181,150,1)] hover:shadow-none hover:translate-y-[2px] hover:translate-x-[2px]" href="#">
+                    Free Estimate
+                </a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface p-2 hover:text-primary transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+
+<main>
+<!-- Hero Section -->
+<section class="py-16 bg-blue-900 dark:bg-blue-950 overflow-hidden relative border-b border-blue-800 dark:border-blue-900">
+<div class="absolute inset-0 z-0">
+<img data-aos="fade-in" alt="Satisfied customer" class="w-full h-full object-cover opacity-30" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1000&auto=format&fit=crop">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile md:px-gutter max-w-4xl mx-auto">
+<h1 class="font-display text-display text-white mb-6 uppercase">Client Testimonials</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">
+    Don't just take our word for it. Read what our residential and commercial clients have to say about our absolute commitment to excellence.
+</p>
+</div>
+</section>
+
+<!-- Google Reviews Carousel -->
+<section class="py-24 bg-[#1e3a8a] overflow-hidden relative border-b border-[#172554]">
+    <div class="max-w-container-max mx-auto px-gutter relative">
+        <div data-aos="fade-up" class="text-center mb-10">
+            <h2 class="font-headline-lg text-4xl text-white font-bold mb-3 tracking-tight">Hear from our Happy Customers!</h2>
+            <p class="font-body-lg text-white/90">Family Owned, Locally and Professionally Run. Simple Affordable Comfort You Can Trust!</p>
+        </div>
+        
+        
+        <div class="marquee-container" style="--track-speed: 15s;">
+            <div class="marquee-track">
+                <!-- Slide 1 -->
+    <div class="marquee-card h-auto pt-8">
+        <div class="bg-white rounded-2xl p-6 h-full flex flex-col relative shadow-[0_8px_30px_rgb(0,0,0,0.12)] text-center mt-6">
+            <div class="absolute -top-12 left-1/2 transform -translate-x-1/2">
+                <div class="relative inline-block">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop" class="w-20 h-20 rounded-full border-4 border-white object-cover shadow-sm">
+                    <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-1 shadow border border-gray-100 flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-4 h-4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 mb-2">
+                <div class="font-headline-md font-bold text-[#1a1a2e] text-lg leading-tight">Marcus T.</div>
+                <div class="text-xs text-gray-500 mt-1">2 days ago</div>
+            </div>
+            
+            <div class="flex justify-center gap-1 mb-4 items-center">
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <span class="material-symbols-outlined text-blue-500 text-[14px] ml-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+            </div>
+            <p class="font-body-md text-gray-700 leading-relaxed text-sm flex-grow mb-4">"When our commercial chiller failed mid-July, the thermal load on our server room was critical. Apex dispatched a diagnostic team within 45 minutes. Their technicians are not merely mechanics; they are systems engineers. Flawless execution under extreme pressure."</p>
+            
+            <div class="mt-auto pt-4 pb-2 border-t border-gray-100">
+                <a href="#" class="text-[11px] text-gray-400 hover:text-gray-600 transition-colors uppercase tracking-widest font-label-bold">Read more</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Slide 2 -->
+    <div class="marquee-card h-auto pt-8">
+        <div class="bg-white rounded-2xl p-6 h-full flex flex-col relative shadow-[0_8px_30px_rgb(0,0,0,0.12)] text-center mt-6">
+            <div class="absolute -top-12 left-1/2 transform -translate-x-1/2">
+                <div class="relative inline-block">
+                    <div class="w-20 h-20 rounded-full border-4 border-white bg-green-600 text-white flex items-center justify-center text-3xl font-bold shadow-sm">S</div>
+                    <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-1 shadow border border-gray-100 flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-4 h-4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 mb-2">
+                <div class="font-headline-md font-bold text-[#1a1a2e] text-lg leading-tight">Sarah J.</div>
+                <div class="text-xs text-gray-500 mt-1">1 week ago</div>
+            </div>
+            
+            <div class="flex justify-center gap-1 mb-4 items-center">
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <span class="material-symbols-outlined text-blue-500 text-[14px] ml-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+            </div>
+            <p class="font-body-md text-gray-700 leading-relaxed text-sm flex-grow mb-4">"The installation of our new heat pump was a masterclass in precision. The crew laid down protective runners, handled the duct modifications perfectly, and the unit operates silently. True professionals."</p>
+            
+            <div class="mt-auto pt-4 pb-2 border-t border-gray-100">
+                <a href="#" class="text-[11px] text-gray-400 hover:text-gray-600 transition-colors uppercase tracking-widest font-label-bold">Read more</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Slide 3 -->
+    <div class="marquee-card h-auto pt-8">
+        <div class="bg-white rounded-2xl p-6 h-full flex flex-col relative shadow-[0_8px_30px_rgb(0,0,0,0.12)] text-center mt-6">
+            <div class="absolute -top-12 left-1/2 transform -translate-x-1/2">
+                <div class="relative inline-block">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop" class="w-20 h-20 rounded-full border-4 border-white object-cover shadow-sm">
+                    <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-1 shadow border border-gray-100 flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-4 h-4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 mb-2">
+                <div class="font-headline-md font-bold text-[#1a1a2e] text-lg leading-tight">David R.</div>
+                <div class="text-xs text-gray-500 mt-1">2 weeks ago</div>
+            </div>
+            
+            <div class="flex justify-center gap-1 mb-4 items-center">
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <span class="material-symbols-outlined text-blue-500 text-[14px] ml-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+            </div>
+            <p class="font-body-md text-gray-700 leading-relaxed text-sm flex-grow mb-4">"Transparent pricing and highly analytical troubleshooting. They found a micro-leak in the evaporator coil that three other companies missed. Saved us from a full system replacement."</p>
+            
+            <div class="mt-auto pt-4 pb-2 border-t border-gray-100">
+                <a href="#" class="text-[11px] text-gray-400 hover:text-gray-600 transition-colors uppercase tracking-widest font-label-bold">Read more</a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Slide 4 -->
+    <div class="marquee-card h-auto pt-8">
+        <div class="bg-white rounded-2xl p-6 h-full flex flex-col relative shadow-[0_8px_30px_rgb(0,0,0,0.12)] text-center mt-6">
+            <div class="absolute -top-12 left-1/2 transform -translate-x-1/2">
+                <div class="relative inline-block">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150&auto=format&fit=crop" class="w-20 h-20 rounded-full border-4 border-white object-cover shadow-sm">
+                    <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-1 shadow border border-gray-100 flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-4 h-4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 mb-2">
+                <div class="font-headline-md font-bold text-[#1a1a2e] text-lg leading-tight">Elena Rodriguez</div>
+                <div class="text-xs text-gray-500 mt-1">1 month ago</div>
+            </div>
+            
+            <div class="flex justify-center gap-1 mb-4 items-center">
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <span class="material-symbols-outlined text-blue-500 text-[14px] ml-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+            </div>
+            <p class="font-body-md text-gray-700 leading-relaxed text-sm flex-grow mb-4">"The team from Max-Volt is incredible. They upgraded my old HVAC system to a high-efficiency unit. The house has never been this comfortable, and my energy bill dropped by 30%. I highly recommend them."</p>
+            
+            <div class="mt-auto pt-4 pb-2 border-t border-gray-100">
+                <a href="#" class="text-[11px] text-gray-400 hover:text-gray-600 transition-colors uppercase tracking-widest font-label-bold">Read more</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Slide 5 -->
+    <div class="marquee-card h-auto pt-8">
+        <div class="bg-white rounded-2xl p-6 h-full flex flex-col relative shadow-[0_8px_30px_rgb(0,0,0,0.12)] text-center mt-6">
+            <div class="absolute -top-12 left-1/2 transform -translate-x-1/2">
+                <div class="relative inline-block">
+                    <div class="w-20 h-20 rounded-full border-4 border-white bg-purple-600 text-white flex items-center justify-center text-3xl font-bold shadow-sm">J</div>
+                    <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-1 shadow border border-gray-100 flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-4 h-4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 mb-2">
+                <div class="font-headline-md font-bold text-[#1a1a2e] text-lg leading-tight">James Walker</div>
+                <div class="text-xs text-gray-500 mt-1">3 months ago</div>
+            </div>
+            
+            <div class="flex justify-center gap-1 mb-4 items-center">
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <span class="material-symbols-outlined text-blue-500 text-[14px] ml-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+            </div>
+            <p class="font-body-md text-gray-700 leading-relaxed text-sm flex-grow mb-4">"Very professional from start to finish. The tech arrived exactly on time and walked me through all the pricing options before starting any work. No hidden fees or surprises."</p>
+            
+            <div class="mt-auto pt-4 pb-2 border-t border-gray-100">
+                <a href="#" class="text-[11px] text-gray-400 hover:text-gray-600 transition-colors uppercase tracking-widest font-label-bold">Read more</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Duplicated slides for seamless loop -->
+<!-- Slide 1 -->
+    <div class="marquee-card h-auto pt-8">
+        <div class="bg-white rounded-2xl p-6 h-full flex flex-col relative shadow-[0_8px_30px_rgb(0,0,0,0.12)] text-center mt-6">
+            <div class="absolute -top-12 left-1/2 transform -translate-x-1/2">
+                <div class="relative inline-block">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop" class="w-20 h-20 rounded-full border-4 border-white object-cover shadow-sm">
+                    <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-1 shadow border border-gray-100 flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-4 h-4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 mb-2">
+                <div class="font-headline-md font-bold text-[#1a1a2e] text-lg leading-tight">Marcus T.</div>
+                <div class="text-xs text-gray-500 mt-1">2 days ago</div>
+            </div>
+            
+            <div class="flex justify-center gap-1 mb-4 items-center">
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <span class="material-symbols-outlined text-blue-500 text-[14px] ml-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+            </div>
+            <p class="font-body-md text-gray-700 leading-relaxed text-sm flex-grow mb-4">"When our commercial chiller failed mid-July, the thermal load on our server room was critical. Apex dispatched a diagnostic team within 45 minutes. Their technicians are not merely mechanics; they are systems engineers. Flawless execution under extreme pressure."</p>
+            
+            <div class="mt-auto pt-4 pb-2 border-t border-gray-100">
+                <a href="#" class="text-[11px] text-gray-400 hover:text-gray-600 transition-colors uppercase tracking-widest font-label-bold">Read more</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Slide 2 -->
+    <div class="marquee-card h-auto pt-8">
+        <div class="bg-white rounded-2xl p-6 h-full flex flex-col relative shadow-[0_8px_30px_rgb(0,0,0,0.12)] text-center mt-6">
+            <div class="absolute -top-12 left-1/2 transform -translate-x-1/2">
+                <div class="relative inline-block">
+                    <div class="w-20 h-20 rounded-full border-4 border-white bg-green-600 text-white flex items-center justify-center text-3xl font-bold shadow-sm">S</div>
+                    <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-1 shadow border border-gray-100 flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-4 h-4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 mb-2">
+                <div class="font-headline-md font-bold text-[#1a1a2e] text-lg leading-tight">Sarah J.</div>
+                <div class="text-xs text-gray-500 mt-1">1 week ago</div>
+            </div>
+            
+            <div class="flex justify-center gap-1 mb-4 items-center">
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <span class="material-symbols-outlined text-blue-500 text-[14px] ml-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+            </div>
+            <p class="font-body-md text-gray-700 leading-relaxed text-sm flex-grow mb-4">"The installation of our new heat pump was a masterclass in precision. The crew laid down protective runners, handled the duct modifications perfectly, and the unit operates silently. True professionals."</p>
+            
+            <div class="mt-auto pt-4 pb-2 border-t border-gray-100">
+                <a href="#" class="text-[11px] text-gray-400 hover:text-gray-600 transition-colors uppercase tracking-widest font-label-bold">Read more</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Slide 3 -->
+    <div class="marquee-card h-auto pt-8">
+        <div class="bg-white rounded-2xl p-6 h-full flex flex-col relative shadow-[0_8px_30px_rgb(0,0,0,0.12)] text-center mt-6">
+            <div class="absolute -top-12 left-1/2 transform -translate-x-1/2">
+                <div class="relative inline-block">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop" class="w-20 h-20 rounded-full border-4 border-white object-cover shadow-sm">
+                    <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-1 shadow border border-gray-100 flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-4 h-4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 mb-2">
+                <div class="font-headline-md font-bold text-[#1a1a2e] text-lg leading-tight">David R.</div>
+                <div class="text-xs text-gray-500 mt-1">2 weeks ago</div>
+            </div>
+            
+            <div class="flex justify-center gap-1 mb-4 items-center">
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <span class="material-symbols-outlined text-blue-500 text-[14px] ml-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+            </div>
+            <p class="font-body-md text-gray-700 leading-relaxed text-sm flex-grow mb-4">"Transparent pricing and highly analytical troubleshooting. They found a micro-leak in the evaporator coil that three other companies missed. Saved us from a full system replacement."</p>
+            
+            <div class="mt-auto pt-4 pb-2 border-t border-gray-100">
+                <a href="#" class="text-[11px] text-gray-400 hover:text-gray-600 transition-colors uppercase tracking-widest font-label-bold">Read more</a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Slide 4 -->
+    <div class="marquee-card h-auto pt-8">
+        <div class="bg-white rounded-2xl p-6 h-full flex flex-col relative shadow-[0_8px_30px_rgb(0,0,0,0.12)] text-center mt-6">
+            <div class="absolute -top-12 left-1/2 transform -translate-x-1/2">
+                <div class="relative inline-block">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150&auto=format&fit=crop" class="w-20 h-20 rounded-full border-4 border-white object-cover shadow-sm">
+                    <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-1 shadow border border-gray-100 flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-4 h-4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 mb-2">
+                <div class="font-headline-md font-bold text-[#1a1a2e] text-lg leading-tight">Elena Rodriguez</div>
+                <div class="text-xs text-gray-500 mt-1">1 month ago</div>
+            </div>
+            
+            <div class="flex justify-center gap-1 mb-4 items-center">
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <span class="material-symbols-outlined text-blue-500 text-[14px] ml-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+            </div>
+            <p class="font-body-md text-gray-700 leading-relaxed text-sm flex-grow mb-4">"The team from Max-Volt is incredible. They upgraded my old HVAC system to a high-efficiency unit. The house has never been this comfortable, and my energy bill dropped by 30%. I highly recommend them."</p>
+            
+            <div class="mt-auto pt-4 pb-2 border-t border-gray-100">
+                <a href="#" class="text-[11px] text-gray-400 hover:text-gray-600 transition-colors uppercase tracking-widest font-label-bold">Read more</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Slide 5 -->
+    <div class="marquee-card h-auto pt-8">
+        <div class="bg-white rounded-2xl p-6 h-full flex flex-col relative shadow-[0_8px_30px_rgb(0,0,0,0.12)] text-center mt-6">
+            <div class="absolute -top-12 left-1/2 transform -translate-x-1/2">
+                <div class="relative inline-block">
+                    <div class="w-20 h-20 rounded-full border-4 border-white bg-purple-600 text-white flex items-center justify-center text-3xl font-bold shadow-sm">J</div>
+                    <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-1 shadow border border-gray-100 flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-4 h-4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 mb-2">
+                <div class="font-headline-md font-bold text-[#1a1a2e] text-lg leading-tight">James Walker</div>
+                <div class="text-xs text-gray-500 mt-1">3 months ago</div>
+            </div>
+            
+            <div class="flex justify-center gap-1 mb-4 items-center">
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <span class="material-symbols-outlined text-blue-500 text-[14px] ml-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+            </div>
+            <p class="font-body-md text-gray-700 leading-relaxed text-sm flex-grow mb-4">"Very professional from start to finish. The tech arrived exactly on time and walked me through all the pricing options before starting any work. No hidden fees or surprises."</p>
+            
+            <div class="mt-auto pt-4 pb-2 border-t border-gray-100">
+                <a href="#" class="text-[11px] text-gray-400 hover:text-gray-600 transition-colors uppercase tracking-widest font-label-bold">Read more</a>
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Premium Add Review Section -->
+<section class="py-section-padding-desktop bg-surface relative border-b border-surface-variant overflow-hidden">
+    <!-- Subtle gradient background -->
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-background to-background pointer-events-none"></div>
+    
+    <div class="max-w-container-max mx-auto px-gutter relative z-10">
+        <div class="bg-surface-container border border-surface-variant rounded-3xl overflow-hidden shadow-2xl flex flex-col lg:flex-row">
+            
+            <!-- Left Side: Content & Trust Signals -->
+            <div class="lg:w-5/12 bg-surface-container-highest p-12 lg:p-16 flex flex-col justify-center relative overflow-hidden">
+                <!-- Abstract graphic behind text -->
+                <div class="absolute -top-24 -left-24 text-primary opacity-5 transform rotate-12">
+                    <span class="material-symbols-outlined text-[300px]">forum</span>
+                </div>
+                
+                <div class="relative z-10">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 bg-primary/20 text-primary-container font-label-bold uppercase tracking-widest text-sm mb-6 border border-primary/30 rounded-full">
+                        <span class="material-symbols-outlined text-sm">rate_review</span> Share Your Experience
+                    </div>
+                    <h3 class="font-headline-lg text-4xl text-on-surface uppercase tracking-tight mb-6">We Value Your Feedback</h3>
+                    <p class="font-body-lg text-on-surface-variant mb-10 leading-relaxed">
+                        At Apex Precision HVAC, we strive for engineering perfection and total customer satisfaction. Your reviews help us maintain our rigorous standards and serve our community better.
+                    </p>
+                    
+                    <div class="flex items-center gap-6 p-6 bg-surface border border-surface-variant rounded-2xl shadow-inner">
+                        <div class="text-center">
+                            <div class="font-display text-5xl text-primary-container font-bold mb-1">4.9</div>
+                            <div class="flex gap-1 justify-center">
+                                <span class="material-symbols-outlined text-sm text-[#fbbc04]" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-sm text-[#fbbc04]" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-sm text-[#fbbc04]" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-sm text-[#fbbc04]" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-sm text-[#fbbc04]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                        </div>
+                        <div class="w-px h-16 bg-surface-variant mx-2"></div>
+                        <div>
+                            <div class="font-label-bold text-on-surface uppercase tracking-widest mb-1">Average Rating</div>
+                            <div class="font-body-sm text-on-surface-variant">Based on 500+ verified customer reviews across all platforms.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Side: The Form -->
+            <div class="lg:w-7/12 p-12 lg:p-16">
+                <form id="add-review-form" class="flex flex-col gap-6">
+                    <!-- Rating Stars -->
+                    <div class="mb-2">
+                        <label class="block font-label-bold text-on-surface-variant uppercase tracking-widest text-sm mb-4">How would you rate your experience?</label>
+                        <div id="star-rating" class="flex gap-2 cursor-pointer">
+                            <span class="material-symbols-outlined text-5xl text-surface-variant hover:text-[#fbbc04] transition-colors hover:scale-110 duration-200" data-value="1">star</span>
+                            <span class="material-symbols-outlined text-5xl text-surface-variant hover:text-[#fbbc04] transition-colors hover:scale-110 duration-200" data-value="2">star</span>
+                            <span class="material-symbols-outlined text-5xl text-surface-variant hover:text-[#fbbc04] transition-colors hover:scale-110 duration-200" data-value="3">star</span>
+                            <span class="material-symbols-outlined text-5xl text-surface-variant hover:text-[#fbbc04] transition-colors hover:scale-110 duration-200" data-value="4">star</span>
+                            <span class="material-symbols-outlined text-5xl text-surface-variant hover:text-[#fbbc04] transition-colors hover:scale-110 duration-200" data-value="5">star</span>
+                        </div>
+                        <input type="hidden" id="review-rating" name="rating" value="0" required>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="review-name" class="block font-label-bold text-on-surface-variant uppercase tracking-widest text-sm mb-2">Full Name</label>
+                            <input type="text" id="review-name" required placeholder="e.g. John Doe" class="w-full bg-surface border border-surface-variant text-on-surface px-4 py-4 focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container text-md rounded transition-all shadow-inner">
+                        </div>
+                        <div>
+                            <label for="review-email" class="block font-label-bold text-on-surface-variant uppercase tracking-widest text-sm mb-2">Email (Optional)</label>
+                            <input type="email" id="review-email" placeholder="john@example.com" class="w-full bg-surface border border-surface-variant text-on-surface px-4 py-4 focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container text-md rounded transition-all shadow-inner">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="review-text" class="block font-label-bold text-on-surface-variant uppercase tracking-widest text-sm mb-2">Your Detailed Review</label>
+                        <textarea id="review-text" required rows="5" placeholder="Tell us about the service you received, the technician's professionalism, and your overall satisfaction..." class="w-full bg-surface border border-surface-variant text-on-surface px-4 py-4 focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container text-md rounded transition-all shadow-inner"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="bg-primary-container text-on-primary-container font-button text-button w-full py-5 uppercase tracking-wider hover:bg-opacity-90 transition-all border border-transparent shadow-[4px_4px_0px_0px_rgba(255,181,150,1)] hover:shadow-none hover:translate-y-[4px] hover:translate-x-[4px] mt-4 flex items-center justify-center gap-2">
+                        <span class="material-symbols-outlined">send</span> Post Review
+                    </button>
+                    
+                    <p class="font-body-sm text-on-surface-variant text-center mt-2 opacity-70">By submitting this form, you agree to our terms of service and privacy policy.</p>
+                </form>
+                
+                <div id="review-success-message" class="hidden text-center py-16 flex flex-col items-center justify-center h-full">
+                    <div class="w-24 h-24 rounded-full bg-green-500/20 flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-6xl text-green-500">verified</span>
+                    </div>
+                    <h4 class="font-headline-lg text-4xl text-on-surface mb-4 uppercase">Thank you!</h4>
+                    <p class="font-body-lg text-on-surface-variant max-w-md">Your feedback has been received. We deeply appreciate you taking the time to share your experience with Apex Precision.</p>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+</main>
+
+
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t-4 border-primary relative overflow-hidden">
+    <!-- Subtle Background Element -->
+    <div class="absolute right-0 bottom-0 opacity-5 pointer-events-none transform translate-x-1/4 translate-y-1/4">
+        <span class="material-symbols-outlined text-[400px]">ac_unit</span>
+    </div>
+    
+    <div class="max-w-container-max mx-auto px-gutter py-16 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8">
+            
+            <!-- Brand & Contact (Takes up more space) -->
+            <div class="lg:col-span-4">
+                <a class="text-headline-md font-headline-md font-bold text-on-surface uppercase tracking-tighter flex items-center gap-2 mb-6" href="index.html">
+                    <div class="w-10 h-10 bg-primary-container rounded-lg flex items-center justify-center">
+                        <span class="material-symbols-outlined text-on-primary-container" data-icon="ac_unit" data-weight="fill">ac_unit</span>
+                    </div>
+                    MAX-VOLT HVAC
+                </a>
+                <p class="font-body-md text-on-surface-variant max-w-sm mb-8 leading-relaxed">
+                    Precision heating and cooling engineering for residential and commercial applications. Setting the standard for reliability and extreme performance.
+                </p>
+                <div class="flex flex-col gap-4 mb-8">
+                    <a href="tel:8005550199" class="flex items-center gap-3 text-on-surface hover:text-primary-container transition-colors group">
+                        <span class="material-symbols-outlined text-primary-container group-hover:scale-110 transition-transform">phone_in_talk</span>
+                        <span class="font-label-bold text-lg">(800) 555-0199</span>
+                    </a>
+                    <div class="flex items-center gap-3 text-on-surface-variant">
+                        <span class="material-symbols-outlined text-primary-container">location_on</span>
+                        <span class="font-body-md">1240 Climate Control Way<br>Industrial District, NY 10001</span>
+                    </div>
+                    <a href="mailto:service@maxvolthvac.com" class="flex items-center gap-3 text-on-surface-variant hover:text-primary-container transition-colors">
+                        <span class="material-symbols-outlined text-primary-container">mail</span>
+                        <span class="font-body-md">service@maxvolthvac.com</span>
+                    </a>
+                </div>
+                <!-- Social Links -->
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-primary hover:text-on-primary transition-all duration-300">
+                        <span class="font-bold text-lg">f</span>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-primary hover:text-on-primary transition-all duration-300">
+                        <span class="font-bold text-lg">in</span>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-primary hover:text-on-primary transition-all duration-300">
+                        <span class="font-bold text-sm">Yelp</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="lg:col-span-2">
+                <h4 class="font-label-bold text-on-surface uppercase tracking-widest mb-6 flex items-center gap-2">
+                    <span class="w-2 h-2 bg-primary rounded-full"></span> Quick Links
+                </h4>
+                <ul class="flex flex-col gap-4">
+                    <li><a class="font-body-md text-on-surface-variant hover:text-primary-container transition-colors flex items-center gap-1 group" href="about.html"><span class="material-symbols-outlined text-sm opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-primary-container">chevron_right</span> About Us</a></li>
+                    <li><a class="font-body-md text-on-surface-variant hover:text-primary-container transition-colors flex items-center gap-1 group" href="services.html"><span class="material-symbols-outlined text-sm opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-primary-container">chevron_right</span> Our Services</a></li>
+                    <li><a class="font-body-md text-on-surface-variant hover:text-primary-container transition-colors flex items-center gap-1 group" href="areas.html"><span class="material-symbols-outlined text-sm opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-primary-container">chevron_right</span> Service Areas</a></li>
+                    <li><a class="font-body-md text-on-surface-variant hover:text-primary-container transition-colors flex items-center gap-1 group" href="reviews.html"><span class="material-symbols-outlined text-sm opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-primary-container">chevron_right</span> Testimonials</a></li>
+                    <li><a class="font-body-md text-on-surface-variant hover:text-primary-container transition-colors flex items-center gap-1 group" href="contact.html"><span class="material-symbols-outlined text-sm opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-primary-container">chevron_right</span> Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <!-- Services -->
+            <div class="lg:col-span-3">
+                <h4 class="font-label-bold text-on-surface uppercase tracking-widest mb-6 flex items-center gap-2">
+                    <span class="w-2 h-2 bg-primary rounded-full"></span> Services
+                </h4>
+                <ul class="flex flex-col gap-4">
+                    <li><a class="font-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#">Air Conditioning Repair</a></li>
+                    <li><a class="font-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#">Heating & Furnace Install</a></li>
+                    <li><a class="font-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#">Preventative Maintenance</a></li>
+                    <li><a class="font-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#">Indoor Air Quality (IAQ)</a></li>
+                    <li><a class="font-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#">Commercial HVAC Systems</a></li>
+                </ul>
+            </div>
+            
+            <!-- Hours & Newsletter -->
+            <div class="lg:col-span-3">
+                <h4 class="font-label-bold text-on-surface uppercase tracking-widest mb-6 flex items-center gap-2">
+                    <span class="w-2 h-2 bg-primary rounded-full"></span> Operating Hours
+                </h4>
+                <ul class="flex flex-col gap-2 mb-8 font-body-md text-on-surface-variant">
+                    <li class="flex justify-between border-b border-outline-variant/30 pb-2"><span>Mon - Fri:</span> <span class="text-on-surface">7:00 AM - 6:00 PM</span></li>
+                    <li class="flex justify-between border-b border-outline-variant/30 pb-2"><span>Saturday:</span> <span class="text-on-surface">8:00 AM - 4:00 PM</span></li>
+                    <li class="flex justify-between pt-1"><span>Sunday:</span> <span class="text-on-surface">Closed</span></li>
+                    <li class="mt-2 text-primary-container font-label-bold flex items-center gap-2">
+                        <span class="material-symbols-outlined text-sm">flash_on</span> 24/7 Emergency Service
+                    </li>
+                </ul>
+                
+                <h4 class="font-label-bold text-on-surface uppercase tracking-widest mb-4">Newsletter</h4>
+                <form class="flex">
+                    <input type="email" placeholder="Email Address" class="w-full bg-surface border border-outline-variant text-on-surface px-4 py-3 focus:outline-none focus:border-primary-container text-sm">
+                    <button type="button" class="bg-primary-container text-on-primary-container px-4 py-3 hover:bg-opacity-90 transition-colors">
+                        <span class="material-symbols-outlined text-xl">send</span>
+                    </button>
+                </form>
+            </div>
+            
+        </div>
+        
+        <!-- Bottom Bar -->
+        <div class="mt-16 pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="font-body-sm text-on-surface-variant text-center md:text-left">
+                © 2024 MAX-VOLT HVAC Services. All rights reserved. <br class="md:hidden"> Fully Licensed & Insured.
+            </p>
+            
+            <!-- Trust Badges Simulation -->
+            <div class="flex items-center gap-4 opacity-70 grayscale">
+                <div class="px-3 py-1 border border-on-surface-variant rounded flex items-center gap-1">
+                    <span class="material-symbols-outlined text-sm">verified_user</span> <span class="text-xs font-bold uppercase">NATE Certified</span>
+                </div>
+                <div class="px-3 py-1 border border-on-surface-variant rounded flex items-center gap-1">
+                    <span class="material-symbols-outlined text-sm">eco</span> <span class="text-xs font-bold uppercase">EPA Approved</span>
+                </div>
+            </div>
+            
+            <div class="flex gap-6 font-body-sm text-on-surface-variant">
+                <a href="#" class="hover:text-primary-container transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-primary-container transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- AOS Animation Scripts -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({
+        duration: 800,
+        once: true,
+        offset: 100,
+        easing: 'ease-out-cubic'
+    });
+</script>
+
+<script>
+    // --- Star Rating Logic ---
+    const stars = document.querySelectorAll('#star-rating span');
+    const ratingInput = document.getElementById('review-rating');
+    let currentRating = 0;
+
+    stars.forEach(star => {
+        // Hover effect
+        star.addEventListener('mouseover', function() {
+            const val = parseInt(this.getAttribute('data-value'));
+            highlightStars(val, true);
+        });
+        
+        // Remove hover effect
+        star.addEventListener('mouseout', function() {
+            highlightStars(currentRating, false);
+        });
+        
+        // Click to set
+        star.addEventListener('click', function() {
+            currentRating = parseInt(this.getAttribute('data-value'));
+            ratingInput.value = currentRating;
+            highlightStars(currentRating, false);
+        });
+    });
+
+    function highlightStars(val, isHover) {
+        stars.forEach(star => {
+            const starVal = parseInt(star.getAttribute('data-value'));
+            if (starVal <= val) {
+                star.classList.remove('text-surface-variant');
+                star.classList.add('text-[#fbbc04]');
+                // Use filled star icon for active
+                star.setAttribute('data-weight', 'fill');
+                star.style.fontVariationSettings = "'FILL' 1";
+            } else {
+                star.classList.add('text-surface-variant');
+                star.classList.remove('text-[#fbbc04]');
+                star.setAttribute('data-weight', 'outline');
+                star.style.fontVariationSettings = "'FILL' 0";
+            }
+        });
+    }
+
+    // --- Form Submission & LocalStorage Logic ---
+    const form = document.getElementById('add-review-form');
+    const successMsg = document.getElementById('review-success-message');
+
+    // Load existing local reviews on page load
+    document.addEventListener('DOMContentLoaded', () => {
+        const storedReviews = JSON.parse(localStorage.getItem('hvac_reviews') || '[]');
+        storedReviews.forEach(review => {
+            appendReviewToCarousel(review.name, review.text);
+        });
+    });
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const rating = parseInt(ratingInput.value);
+        if (rating === 0) {
+            alert('Please select a star rating.');
+            return;
+        }
+
+        const name = document.getElementById('review-name').value;
+        const text = document.getElementById('review-text').value;
+
+        // 5-Star Filter Logic
+        if (rating === 5) {
+            // Save to LocalStorage
+            const storedReviews = JSON.parse(localStorage.getItem('hvac_reviews') || '[]');
+            storedReviews.push({ name: name, text: text, date: 'Just now' });
+            localStorage.setItem('hvac_reviews', JSON.stringify(storedReviews));
+            
+            // Append dynamically to Swiper
+            appendReviewToCarousel(name, text);
+        }
+        
+        // Hide form, show success (regardless of rating)
+        form.classList.add('hidden');
+        successMsg.classList.remove('hidden');
+    });
+
+    function appendReviewToCarousel(name, text) {
+        const initial = name.charAt(0).toUpperCase();
+        const starsSvg = Array(5).fill('<svg class="w-4 h-4 text-[#fbbc04] fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>').join('');
+        
+        const slideHtml = `
+        <div class="marquee-card h-auto pt-8">
+            <div class="bg-white rounded-2xl p-6 h-full flex flex-col relative shadow-[0_8px_30px_rgb(0,0,0,0.12)] text-center mt-6">
+                <div class="absolute -top-12 left-1/2 transform -translate-x-1/2">
+                    <div class="relative inline-block">
+                        <div class="w-20 h-20 rounded-full border-4 border-white bg-blue-600 text-white flex items-center justify-center text-3xl font-bold shadow-sm">${initial}</div>
+                        <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-1 shadow border border-gray-100 flex items-center justify-center">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-4 h-4">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 mb-2">
+                    <div class="font-headline-md font-bold text-[#1a1a2e] text-lg leading-tight">${name}</div>
+                    <div class="text-xs text-gray-500 mt-1">Just now</div>
+                </div>
+                
+                <div class="flex justify-center gap-1 mb-4 items-center">
+                    ${starsSvg}
+                    <span class="material-symbols-outlined text-blue-500 text-[14px] ml-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+                </div>
+                <p class="font-body-md text-gray-700 leading-relaxed text-sm flex-grow mb-4">"${text}"</p>
+                
+                <div class="mt-auto pt-4 pb-2 border-t border-gray-100">
+                    <a href="#" class="text-[11px] text-gray-400 hover:text-gray-600 transition-colors uppercase tracking-widest font-label-bold">Read more</a>
+                </div>
+            </div>
+        </div>
+        `;
+        
+        const wrapper = document.querySelector('.marquee-track');
+        wrapper.insertAdjacentHTML('afterbegin', slideHtml);
+        
+        
+    }
+</script>
+
+    
+
+    
+</body></html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Service Areas - Apex Precision HVAC</title>
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Design System Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#e0e0ff",
+                    "surface-variant": "#31334b",
+                    "outline": "#a98a7e",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "error": "#ffb4ab",
+                    "surface": "#0f1128",
+                    "surface-container-high": "#26283f",
+                    "primary": "#ffb596",
+                    "on-tertiary": "#2f3131",
+                    "background": "#0f1128",
+                    "primary-container": "#f26411",
+                    "primary-fixed-dim": "#ffb596",
+                    "on-secondary-fixed": "#1a1a2e",
+                    "error-container": "#93000a",
+                    "surface-container-lowest": "#0a0c22",
+                    "on-primary-fixed": "#360f00",
+                    "on-tertiary-container": "#282a2a",
+                    "surface-dim": "#0f1128",
+                    "on-primary-fixed-variant": "#7c2e00",
+                    "outline-variant": "#594137",
+                    "inverse-primary": "#a33e00",
+                    "surface-tint": "#ffb596",
+                    "surface-container-highest": "#31334b",
+                    "secondary-container": "#47475d",
+                    "on-surface-variant": "#e1bfb2",
+                    "tertiary": "#c6c6c7",
+                    "on-primary-container": "#4d1900",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-secondary-container": "#b8b6d0",
+                    "primary-fixed": "#ffdbcd",
+                    "on-primary": "#581e00",
+                    "surface-bright": "#35374f",
+                    "on-error": "#690005",
+                    "surface-container-low": "#181a30",
+                    "secondary": "#c6c4df",
+                    "inverse-on-surface": "#2d2f46",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "secondary-fixed-dim": "#c6c4df",
+                    "on-surface": "#e0e0ff",
+                    "inverse-surface": "#e0e0ff",
+                    "on-secondary": "#2f2e43",
+                    "on-secondary-fixed-variant": "#45455b",
+                    "tertiary-container": "#909191",
+                    "on-error-container": "#ffdad6",
+                    "secondary-fixed": "#e2e0fc",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "surface-container": "#1c1e34"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "stack-gap": "32px",
+                    "section-padding-mobile": "64px",
+                    "section-padding-desktop": "120px",
+                    "container-max": "1280px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Oswald"],
+                    "body-md": ["Inter"],
+                    "button": ["Oswald"],
+                    "body-lg": ["Inter"],
+                    "label-bold": ["Inter"],
+                    "headline-md": ["Oswald"],
+                    "headline-lg-mobile": ["Oswald"],
+                    "display": ["Oswald"]
+            },
+            "fontSize": {
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "button": ["18px", {"lineHeight": "24px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display": ["72px", {"lineHeight": "80px", "letterSpacing": "0.02em", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        /* Base styles enforcing the rigid aesthetic */
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            -webkit-font-smoothing: antialiased;
+        }
+        .sharp-border { border-radius: 0; }
+        
+        /* Interactive states for FAQs */
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+        details[open] summary ~ * { animation: sweep .3s ease-in-out; }
+        @keyframes sweep {
+            0%    {opacity: 0; margin-top: -10px}
+            100%  {opacity: 1; margin-top: 0px}
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen" style="background-color: rgb(15, 17, 40);">
+<!-- TopNavBar (Shared Component JSON Source of Truth) -->
+<header class="bg-surface dark:bg-surface fixed top-0 w-full z-50 border-b border-surface-variant dark:border-surface-variant flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto left-0 right-0">
+<div class="font-headline-md text-headline-md text-on-surface dark:text-on-surface font-bold tracking-tighter uppercase">
+            Apex Precision HVAC
+        </div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-button text-button uppercase tracking-wider text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200" href="#">Services</a>
+<a class="font-button text-button uppercase tracking-wider text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200" href="#">About</a>
+<a class="font-button text-button uppercase tracking-wider text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200" href="#">Reviews</a>
+<!-- ACTIVE NAV ITEM -->
+<a class="font-button text-button uppercase tracking-wider text-primary dark:text-primary border-b-2 border-primary pb-1 scale-95 transition-transform duration-150" href="#">Areas</a>
+<a class="font-button text-button uppercase tracking-wider text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200" href="#">Contact</a>
+</nav>
+<div class="hidden md:flex items-center gap-6">
+<span class="font-button text-button text-primary dark:text-primary tracking-wider">(555) 012-3456</span>
+<button class="bg-primary-container text-on-primary-container font-button text-button uppercase tracking-wider px-6 py-2 sharp-border hover:bg-inverse-primary transition-colors duration-200 border border-primary-container">
+                Free Estimate
+            </button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</header>
+<!-- Spacer for fixed header -->
+<div class="h-20 w-full bg-background"></div>
+<!-- Hero Section -->
+<section class="relative py-section-padding-mobile md:py-section-padding-desktop px-margin-mobile md:px-gutter flex items-center min-h-[50vh] border-b border-surface-variant overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0 bg-cover bg-center opacity-40" data-alt="A highly detailed, cinematic wide shot of a modern city skyline at night, viewed from an elevated perspective. The sprawling metropolis is illuminated with a sophisticated mix of cool blue architectural lights and warm amber streetlamps, contrasting sharply against a deep charcoal and navy night sky. The scene conveys a profound sense of scale, reliability, and continuous operation, perfectly aligning with a premium, high-tech industrial and corporate aesthetic. The dramatic lighting emphasizes the rigid, geometric structure of the urban landscape." style="background-image: url(&quot;{{DATA:IMAGE:IMAGE_10}}&quot;);"></div>
+<div class="max-w-container-max mx-auto relative z-10 w-full grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-10 lg:col-span-8">
+<h1 class="font-display text-on-background mb-stack-gap uppercase text-5xl md:text-8xl font-black tracking-tighter">
+                    Proudly Serving <br><span class="text-primary-container">Metropolis</span> &amp; Surrounding Areas
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl border-l-2 border-primary-container pl-6">
+                    We deliver rapid-response, precision HVAC engineering solutions across the entire metropolitan region. Our highly trained technicians are strategically dispatched to ensure your critical environments remain optimal, 24/7/365.
+                </p>
+</div>
+</div>
+</section>
+<!-- Map & Visual Confirmation -->
+<section class="py-stack-gap bg-surface border-b border-surface-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter h-64 md:h-96 w-full bg-surface-container-high border border-surface-variant relative flex items-center justify-center overflow-hidden" data-location="Metropolis">
+<!-- Conceptual placeholder for actual map implementation -->
+<div class="absolute inset-0 opacity-30 bg-[url('https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&amp;w=2000&amp;auto=format&amp;fit=crop')] bg-cover bg-center grayscale" data-alt="A meticulously detailed, abstract digital map visualization displaying a complex network of illuminated routes and zones overlaying a dark charcoal grid. Bright, glowing orange and amber nodes pulse at strategic intersections, representing active dispatch units and rapid response coverage areas across a vast metropolitan sector. The aesthetic is strictly utilitarian, highly technical, and deeply modern, utilizing sharp lines and high contrast against a nearly black background to communicate precision and technological superiority in logistics."></div>
+<div class="z-10 flex flex-col items-center bg-surface/80 p-6 border border-surface-bright backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-2" style="font-variation-settings: 'FILL' 1;">my_location</span>
+<span class="font-button text-button uppercase tracking-wider text-on-surface">Active Dispatch Zone</span>
+</div>
+</div>
+</section>
+<!-- Coverage Grid -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop px-margin-mobile md:px-gutter bg-background">
+<div class="max-w-container-max mx-auto">
+<div class="mb-stack-gap md:mb-[80px]">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase mb-4">Regional Coverage <span class="text-primary-container">Matrix</span></h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">Select your district to view targeted response times and specific municipal coverage zones. Our grid layout ensures efficient deployment of critical resources.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- District Block 1 -->
+<div class="bg-surface-container border border-surface-variant p-8 sharp-border hover:border-primary transition-colors duration-300 group">
+<div class="flex items-center gap-4 mb-6 border-b border-surface-bright pb-4">
+<span class="material-symbols-outlined text-primary-container text-3xl group-hover:scale-110 transition-transform">explore</span>
+<h3 class="font-headline-md text-xl font-bold text-on-surface uppercase tracking-wide">North District</h3>
+</div>
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<li class="flex justify-between items-center border-b border-surface/50 pb-2">
+<span class="">Midtown Core</span>
+<span class="text-primary-container text-xs font-label-bold uppercase bg-surface-bright px-2 py-1">Priority Zone</span>
+</li>
+<li class="flex justify-between items-center border-b border-surface/50 pb-2">
+<span class="">The Heights</span>
+<span class="text-tertiary text-xs uppercase">Standard</span>
+</li>
+<li class="flex justify-between items-center border-b border-surface/50 pb-2">
+<span class="">Pine Valley Tech Park</span>
+<span class="text-tertiary text-xs uppercase">Standard</span>
+</li>
+<li class="flex justify-between items-center pb-2">
+<span class="">Riverdale Estates</span>
+<span class="text-tertiary text-xs uppercase">Standard</span>
+</li>
+</ul>
+</div>
+<!-- District Block 2 -->
+<div class="bg-surface-container border border-surface-variant p-8 sharp-border hover:border-primary transition-colors duration-300 group">
+<div class="flex items-center gap-4 mb-6 border-b border-surface-bright pb-4">
+<span class="material-symbols-outlined text-primary-container text-3xl group-hover:scale-110 transition-transform">radar</span>
+<h3 class="font-headline-md text-xl font-bold text-on-surface uppercase tracking-wide">Central Corridor</h3>
+</div>
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<li class="flex justify-between items-center border-b border-surface/50 pb-2">
+<span class="">Financial District</span>
+<span class="text-primary-container text-xs font-label-bold uppercase bg-surface-bright px-2 py-1">Priority Zone</span>
+</li>
+<li class="flex justify-between items-center border-b border-surface/50 pb-2">
+<span class="">Innovation Quarter</span>
+<span class="text-primary-container text-xs font-label-bold uppercase bg-surface-bright px-2 py-1">Priority Zone</span>
+</li>
+<li class="flex justify-between items-center border-b border-surface/50 pb-2">
+<span class="">Historic Center</span>
+<span class="text-tertiary text-xs uppercase">Standard</span>
+</li>
+<li class="flex justify-between items-center pb-2">
+<span class="">Arts District</span>
+<span class="text-tertiary text-xs uppercase">Standard</span>
+</li>
+</ul>
+</div>
+<!-- District Block 3 -->
+<div class="bg-surface-container border border-surface-variant p-8 sharp-border hover:border-primary transition-colors duration-300 group">
+<div class="flex items-center gap-4 mb-6 border-b border-surface-bright pb-4">
+<span class="material-symbols-outlined text-primary-container text-3xl group-hover:scale-110 transition-transform">near_me</span>
+<h3 class="font-headline-md text-xl font-bold text-on-surface uppercase tracking-wide">South Industrial</h3>
+</div>
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<li class="flex justify-between items-center border-b border-surface/50 pb-2">
+<span class="">Port Authority</span>
+<span class="text-primary-container text-xs font-label-bold uppercase bg-surface-bright px-2 py-1">24/7 Heavy</span>
+</li>
+<li class="flex justify-between items-center border-b border-surface/50 pb-2">
+<span class="">Manufacturing Hub</span>
+<span class="text-primary-container text-xs font-label-bold uppercase bg-surface-bright px-2 py-1">24/7 Heavy</span>
+</li>
+<li class="flex justify-between items-center border-b border-surface/50 pb-2">
+<span class="">Southpoint Suburbs</span>
+<span class="text-tertiary text-xs uppercase">Standard</span>
+</li>
+<li class="flex justify-between items-center pb-2">
+<span class="">Airport Logistics Park</span>
+<span class="text-tertiary text-xs uppercase">Standard</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Logistics FAQ -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop px-margin-mobile md:px-gutter bg-surface border-t border-b border-surface-variant">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4 md:pr-8 mb-8 md:mb-0">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase mb-6 leading-tight">Dispatch &amp; <br>Response Time</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">We utilize advanced telematics and routing algorithms to minimize downtime. Consult our logistics FAQ for expectations regarding deployment to your sector.</p>
+<div class="inline-flex items-center gap-3 border border-surface-bright p-4 sharp-border">
+<span class="material-symbols-outlined text-primary-container text-2xl" style="font-variation-settings: 'FILL' 1;">timer</span>
+<div>
+<div class="font-label-bold text-label-bold text-on-surface uppercase">Average Dispatch Time</div>
+<div class="font-headline-md text-xl font-bold text-primary-container">42 Minutes</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-8 space-y-4">
+<!-- FAQ Item 1 -->
+<details class="bg-surface-container border border-surface-variant sharp-border group cursor-pointer" open="">
+<summary class="p-6 font-headline-md text-lg font-bold uppercase text-on-surface flex justify-between items-center hover:text-primary-container transition-colors">
+                        What constitutes a Priority Zone?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">keyboard_arrow_down</span>
+</summary>
+<div class="px-6 pb-6 font-body-md text-body-md text-on-surface-variant border-t border-surface-bright pt-4 mt-2">
+                        Priority Zones encompass commercial centers, hospitals, server farms, and densely populated residential towers where HVAC failure poses an immediate structural or health risk. Assets in these zones are guaranteed an on-site technician within 60 minutes of dispatch.
+                    </div>
+</details>
+<!-- FAQ Item 2 -->
+<details class="bg-surface-container border border-surface-variant sharp-border group cursor-pointer">
+<summary class="p-6 font-headline-md text-lg font-bold uppercase text-on-surface flex justify-between items-center hover:text-primary-container transition-colors">
+                        Do you charge extended travel fees for outer suburbs?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">keyboard_arrow_down</span>
+</summary>
+<div class="px-6 pb-6 font-body-md text-body-md text-on-surface-variant border-t border-surface-bright pt-4 mt-2">
+                        Apex Precision HVAC operates on a unified flat-rate diagnostic fee across all listed coverage areas. We do not penalize clients for their geographic location within our operational footprint. Transparent pricing is established before any work commences.
+                    </div>
+</details>
+<!-- FAQ Item 3 -->
+<details class="bg-surface-container border border-surface-variant sharp-border group cursor-pointer">
+<summary class="p-6 font-headline-md text-lg font-bold uppercase text-on-surface flex justify-between items-center hover:text-primary-container transition-colors">
+                        How are emergency calls handled after standard business hours?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">keyboard_arrow_down</span>
+</summary>
+<div class="px-6 pb-6 font-body-md text-body-md text-on-surface-variant border-t border-surface-bright pt-4 mt-2">
+                        Our centralized command center operates 24/7. After-hours calls are routed directly to the duty supervisor, who dispatches the nearest available mobile unit via GPS telematics, ensuring rapid, reliable response regardless of the time of day.
+                    </div>
+</details>
+</div>
+</div>
+</section>
+<!-- High-Impact CTA -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop px-margin-mobile md:px-gutter relative overflow-hidden flex items-center justify-center border-b border-primary/20 bg-cover bg-center" style="background-image: linear-gradient(rgba(15, 17, 40, 0.85), rgba(15, 17, 40, 0.85)), url('{{DATA:IMAGE:IMAGE_2}}');">
+<!-- Abstract Tech Element -->
+<div class="absolute right-0 top-0 h-full w-1/2 opacity-5 flex items-center justify-end pointer-events-none">
+<div class="w-[800px] h-[800px] border border-on-surface rounded-full translate-x-1/4"></div>
+<div class="absolute w-[600px] h-[600px] border border-on-surface rounded-full translate-x-1/4"></div>
+</div>
+<div class="max-w-3xl mx-auto text-center relative z-10">
+<div class="inline-flex items-center gap-2 mb-4">
+<span class="w-3 h-3 bg-primary-container rounded-full animate-pulse"></span>
+<span class="font-label-bold text-label-bold text-primary-container uppercase tracking-widest">Units Available Now</span>
+</div>
+<h2 class="font-display text-headline-lg-mobile md:text-display text-on-surface uppercase mb-6 leading-tight">Secure Your <br>Environment Today</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-gap">
+                Do not wait for complete mechanical failure. Our master technicians are actively deployed in your district. Contact command to schedule immediate diagnostics or preventative maintenance.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary-container text-on-primary-container font-button text-button uppercase tracking-wider px-10 py-5 sharp-border hover:bg-inverse-primary transition-colors duration-200 inline-flex items-center justify-center gap-3 border border-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">build</span>
+                    Request Dispatch
+                </button>
+<button class="bg-surface text-on-surface font-button text-button uppercase tracking-wider px-10 py-5 sharp-border hover:bg-surface-bright transition-colors duration-200 border border-surface-variant inline-flex items-center justify-center gap-3">
+<span class="material-symbols-outlined">call</span>
+                    (555) 012-3456
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer (Shared Component JSON Source of Truth) -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-surface-variant dark:border-surface-variant w-full mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center py-section-padding-mobile md:py-12 px-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-on-surface dark:text-on-surface font-bold tracking-tighter uppercase mb-8 md:mb-0">
+                Apex Precision HVAC
+            </div>
+<div class="flex flex-col md:flex-row gap-6 md:gap-8 items-center mb-8 md:mb-0">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Residential Services</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Commercial HVAC</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Emergency Repair</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Terms of Service</a>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant opacity-70">
+                © 2024 Apex Precision HVAC. All rights reserved.
+            </div>
+</div>
+</footer>
+
+
+</body></html>

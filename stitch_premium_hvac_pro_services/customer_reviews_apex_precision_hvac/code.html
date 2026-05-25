@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Apex Precision HVAC - Reviews</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#e0e0ff",
+                        "surface-variant": "#31334b",
+                        "outline": "#a98a7e",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "error": "#ffb4ab",
+                        "surface": "#0f1128",
+                        "surface-container-high": "#26283f",
+                        "primary": "#ffb596",
+                        "on-tertiary": "#2f3131",
+                        "background": "#0f1128",
+                        "primary-container": "#f26411",
+                        "primary-fixed-dim": "#ffb596",
+                        "on-secondary-fixed": "#1a1a2e",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#0a0c22",
+                        "on-primary-fixed": "#360f00",
+                        "on-tertiary-container": "#282a2a",
+                        "surface-dim": "#0f1128",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "outline-variant": "#594137",
+                        "inverse-primary": "#a33e00",
+                        "surface-tint": "#ffb596",
+                        "surface-container-highest": "#31334b",
+                        "secondary-container": "#47475d",
+                        "on-surface-variant": "#e1bfb2",
+                        "tertiary": "#c6c6c7",
+                        "on-primary-container": "#4d1900",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-secondary-container": "#b8b6d0",
+                        "primary-fixed": "#ffdbcd",
+                        "on-primary": "#581e00",
+                        "surface-bright": "#35374f",
+                        "on-error": "#690005",
+                        "surface-container-low": "#181a30",
+                        "secondary": "#c6c4df",
+                        "inverse-on-surface": "#2d2f46",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "secondary-fixed-dim": "#c6c4df",
+                        "on-surface": "#e0e0ff",
+                        "inverse-surface": "#e0e0ff",
+                        "on-secondary": "#2f2e43",
+                        "on-secondary-fixed-variant": "#45455b",
+                        "tertiary-container": "#909191",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#e2e0fc",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "surface-container": "#1c1e34"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-gap": "32px",
+                        "section-padding-mobile": "64px",
+                        "section-padding-desktop": "120px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Oswald"],
+                        "body-md": ["Inter"],
+                        "button": ["Oswald"],
+                        "body-lg": ["Inter"],
+                        "label-bold": ["Inter"],
+                        "headline-md": ["Oswald"],
+                        "headline-lg-mobile": ["Oswald"],
+                        "display": ["Oswald"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "button": ["18px", { "lineHeight": "24px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display": ["72px", { "lineHeight": "80px", "letterSpacing": "0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-white">
+<!-- TopNavBar Shared Component -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface border-b border-surface-variant dark:border-surface-variant flat no shadows">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<!-- Brand Logo -->
+<a class="font-headline-md text-headline-md text-on-surface dark:text-on-surface font-bold tracking-tighter" href="#">
+                Apex Precision HVAC
+            </a>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex gap-8 items-center font-button text-button uppercase tracking-wider">
+<a class="text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">Services</a>
+<a class="text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">About</a>
+<!-- Active Navigation Item -->
+<a aria-current="page" class="text-primary dark:text-primary border-b-2 border-primary pb-1 hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">Reviews</a>
+<a class="text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">Areas</a>
+<a class="text-on-surface dark:text-on-surface hover:text-primary-container dark:hover:text-primary-container transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">Contact</a>
+</nav>
+<!-- Actions -->
+<div class="hidden lg:flex items-center gap-6">
+<span class="text-primary dark:text-primary font-button text-button uppercase tracking-wider">(555) 012-3456</span>
+<a class="bg-primary-container text-on-primary-container px-6 py-3 font-button text-button uppercase tracking-wider hover:bg-inverse-primary transition-colors duration-200 active:scale-95 border border-primary-container rounded-none" href="#">
+                    Free Estimate
+                </a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface material-symbols-outlined text-3xl">menu</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-20">
+<!-- Hero Section with Background Image -->
+<section class="relative bg-surface border-b border-surface-variant overflow-hidden" data-alt="A dimly lit, highly professional corporate setting focusing on high-end mechanical engineering precision. Dark, cool-toned shadows dominate the background, offset by subtle, warm orange rim lighting that subtly illuminates metallic ductwork and structural beams. The aesthetic is extremely modern, authoritative, and minimalist, utilizing deep navy and slate greys to create a premium dark-mode atmosphere typical of high-end industrial design." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAOlKKkFYFyOSJjpVIiRao1GZmRs4edKRpCVLlBUXA1ln3jyNugBmn0EmvRDwkIo9FuW-2BqgZe_Xohy8Tsuj70ueOXdIx8wRStgvAjNO8Ck8-oBKvcwyTtAno_epUxJBa2n8g5yFnfHss9VF9ybf9c8-I-AYvqpAwalLvQEB1MoYVDTw7Q0xzjSSsH1gMsnIqun6MW7y3UqOqYCULSi67Wz1JL3fdwKydLyFMoa5FZlFNrzeHBh1bUdJFcM-Oo2o8hYEQeE8vlW7o'); background-size: cover; background-position: center;">
+<!-- Dark Overlay for Contrast -->
+<div class="absolute inset-0 bg-surface/90 mix-blend-multiply"></div>
+<div class="relative max-w-container-max mx-auto px-gutter py-section-padding-mobile md:py-section-padding-desktop flex flex-col md:flex-row items-center justify-between gap-stack-gap">
+<div class="max-w-2xl">
+<h1 class="font-display text-display text-on-surface mb-6 uppercase tracking-tighter">Verified Excellence</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-xl">
+                        We don't just repair systems; we engineer comfort. Read unedited accounts from homeowners and facility managers who rely on our technical mastery and rapid response times.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-primary-container text-white px-8 py-4 font-button text-button uppercase tracking-wider hover:bg-inverse-primary transition-colors duration-200 border border-primary-container rounded-none inline-flex items-center gap-2" href="#leave-review">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">edit_square</span>
+                            Leave a Review
+                        </a>
+<div class="flex items-center gap-4 px-6 py-4 border border-surface-variant bg-surface-container/50 backdrop-blur-sm">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-bold text-label-bold text-on-surface uppercase">4.9/5 Average</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reviews Bento Grid -->
+<section class="py-section-padding-desktop bg-background">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 auto-rows-min">
+<!-- Review Card 1 (Taller) -->
+<article class="bg-surface-container border border-surface-variant p-8 rounded-none flex flex-col justify-between hover:border-primary/50 transition-colors duration-300 md:col-span-2 lg:col-span-1 lg:row-span-2">
+<div>
+<div class="flex text-primary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface mb-8 italic">
+                                "When our commercial chiller failed mid-July, the thermal load on our server room was critical. Apex dispatched a diagnostic team within 45 minutes. Their technicians are not merely mechanics; they are systems engineers. They bypassed the failed logic board, restored temporary cooling, and had the OEM part installed by 8 AM the next day. Flawless execution under extreme pressure."
+                            </p>
+</div>
+<div class="border-t border-surface-variant pt-6 mt-auto">
+<p class="font-label-bold text-label-bold text-primary uppercase tracking-widest">Marcus T.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Director of IT Ops, Downtown Metro</p>
+</div>
+</article>
+<!-- Review Card 2 -->
+<article class="bg-surface-container border border-surface-variant p-8 rounded-none flex flex-col justify-between hover:border-primary/50 transition-colors duration-300">
+<div>
+<div class="flex text-primary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-8">
+                                "The installation of our new heat pump was a masterclass in precision. The crew laid down protective runners, handled the duct modifications perfectly, and the unit operates silently. True professionals."
+                            </p>
+</div>
+<div class="border-t border-surface-variant pt-6 mt-auto">
+<p class="font-label-bold text-label-bold text-primary uppercase tracking-widest">Sarah J.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Residential Homeowner, North Hills</p>
+</div>
+</article>
+<!-- Review Card 3 -->
+<article class="bg-surface border border-surface-variant p-8 rounded-none flex flex-col justify-between hover:border-primary/50 transition-colors duration-300 relative overflow-hidden">
+<!-- Subtle decorative accent -->
+<div class="absolute top-0 right-0 w-16 h-16 bg-primary/10 rounded-bl-full"></div>
+<div>
+<div class="flex text-primary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-8">
+                                "Transparent pricing and highly analytical troubleshooting. They found a micro-leak in the evaporator coil that three other companies missed. Saved us from a full system replacement."
+                            </p>
+</div>
+<div class="border-t border-surface-variant pt-6 mt-auto">
+<p class="font-label-bold text-label-bold text-primary uppercase tracking-widest">David R.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Property Manager, Westside</p>
+</div>
+</article>
+<!-- Review Card 4 -->
+<article class="bg-surface-container border border-surface-variant p-8 rounded-none flex flex-col justify-between hover:border-primary/50 transition-colors duration-300 lg:col-span-2">
+<div>
+<div class="flex text-primary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface mb-8">
+                                "I was highly impressed by the strict adherence to safety protocols and the pristine condition they left the mechanical room in. The Apex technicians mapped out the entire airflow schematic before recommending upgrades. The resulting efficiency gain reduced our winter utility overhead by 22%. Outstanding return on investment."
+                            </p>
+</div>
+<div class="border-t border-surface-variant pt-6 mt-auto flex justify-between items-end">
+<div>
+<p class="font-label-bold text-label-bold text-primary uppercase tracking-widest">Elena V.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Facility Operations, Tech Park</p>
+</div>
+<span class="material-symbols-outlined text-surface-bright text-4xl" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+</article>
+</div>
+<!-- Load More Action -->
+<div class="mt-16 text-center">
+<button class="bg-transparent text-primary px-8 py-4 font-button text-button uppercase tracking-wider hover:bg-surface-container transition-colors duration-200 border border-primary rounded-none inline-flex items-center gap-2">
+                        Load More Reviews
+                        <span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Submit Review Form Section -->
+<section class="py-section-padding-desktop bg-surface-container-lowest border-y border-surface-variant" id="leave-review">
+<div class="max-w-4xl mx-auto px-gutter">
+<div class="bg-surface border border-surface-variant p-8 md:p-12 shadow-2xl">
+<div class="mb-10 text-center">
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase tracking-tight mb-4">Submit Your Experience</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">We value rigorous feedback to maintain our engineering standards.</p>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-bold text-label-bold text-on-surface-variant uppercase block" for="name">Full Name</label>
+<input class="w-full bg-surface-container border border-surface-variant focus:border-primary-container focus:ring-0 text-on-surface p-4 rounded-none transition-colors" id="name" placeholder="e.g. John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-bold text-label-bold text-on-surface-variant uppercase block" for="location">City / Neighborhood</label>
+<input class="w-full bg-surface-container border border-surface-variant focus:border-primary-container focus:ring-0 text-on-surface p-4 rounded-none transition-colors" id="location" placeholder="e.g. North Hills" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-bold text-label-bold text-on-surface-variant uppercase block">Service Rating</label>
+<div class="flex gap-2 text-surface-variant cursor-pointer hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-3xl">star</span>
+<span class="material-symbols-outlined text-3xl">star</span>
+<span class="material-symbols-outlined text-3xl">star</span>
+<span class="material-symbols-outlined text-3xl">star</span>
+<span class="material-symbols-outlined text-3xl">star</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-bold text-label-bold text-on-surface-variant uppercase block" for="review">Detailed Review</label>
+<textarea class="w-full bg-surface-container border border-surface-variant focus:border-primary-container focus:ring-0 text-on-surface p-4 rounded-none transition-colors resize-none" id="review" placeholder="Describe the service provided and the performance of our technicians..." rows="5"></textarea>
+</div>
+<button class="w-full bg-primary-container text-white px-8 py-4 font-button text-button uppercase tracking-wider hover:bg-inverse-primary transition-colors duration-200 border border-primary-container rounded-none mt-4" type="button">
+                            Submit Review
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="w-full bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-surface-variant dark:border-surface-variant flat no shadows">
+<div class="flex flex-col md:flex-row justify-between items-center py-section-padding-mobile md:py-12 px-gutter max-w-container-max mx-auto">
+<div class="mb-6 md:mb-0 text-center md:text-left">
+<span class="font-headline-md text-headline-md text-on-surface dark:text-on-surface block mb-2">Apex Precision HVAC</span>
+<span class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant">© 2024 Apex Precision HVAC. All rights reserved.</span>
+</div>
+<nav class="flex flex-wrap justify-center gap-6 font-body-md text-body-md">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Residential Services</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Commercial HVAC</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Emergency Repair</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary underline transition-opacity duration-200" href="#">Terms of Service</a>
+</nav>
+</div>
+</footer>
+</body></html>
